@@ -1,0 +1,50 @@
+{
+  "name": "whispers-of-the-world-revelation",
+  "version": "2.0.0",
+  "private": true,
+  "description": "世界的低语：启示录 —— 卡牌对战视觉小说",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/clean-build.js && vite build && node scripts/budget.js",
+    "build:e2e": "node scripts/build-e2e.js",
+    "preview": "vite preview",
+    "start": "node scripts/serve.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tools tests scripts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check:unit": "npm run typecheck && npm run lint && npm run story:lint && npm run test",
+    "check": "npm run check:unit",
+    "test:e2e": "npm run build:e2e && playwright test --workers=1",
+    "test:e2e:parallel": "npm run build:e2e && playwright test --workers=3",
+    "e2e": "npm run test:e2e",
+    "release:verify": "npm run build && tsx tools/release/scan.ts dist",
+    "story:lint": "tsx tools/story/lint.ts",
+    "story:graph": "tsx tools/story/graph.ts",
+    "assets:optimize": "node scripts/optimize-assets.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/core": "^7.29.13",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "1.64",
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^26.6.6",
+    "eslint": "^10.14.0",
+    "globals": "^17.14.0",
+    "jsdom": "^29.1.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.72.1",
+    "vite": "^8.3.6",
+    "vitest": "^5.1.0"
+  },
+  "dependencies": {
+    "@preact/signals": "^2.11.4",
+    "inkjs": "^2.4.0",
+    "preact": "^11.1.1"
+  }
+}

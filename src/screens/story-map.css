@@ -1,0 +1,191 @@
+/* 故事路线图。只在打开路线页时加载。 */
+.story-screen::before {
+  background: linear-gradient(90deg, rgba(8, 7, 12, 0.86) 0%, rgba(8, 7, 12, 0.62) 42%, rgba(8, 7, 12, 0.78) 100%);
+}
+.story-screen .screen-body {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.story-screen .screen-head { flex-shrink: 0; }
+
+.story-layout {
+  display: flex;
+  gap: 28px;
+  align-items: stretch;
+  flex: 1;
+  min-height: 0;
+}
+.story-scenes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 360px;
+  flex: none;
+  overflow: auto;
+}
+.story-scenes button {
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(12, 10, 16, 0.72);
+  color: var(--text);
+  font: inherit;
+  font-size: 24px;
+  text-align: left;
+  cursor: pointer;
+}
+.story-scenes button.on,
+.story-scenes button:hover,
+.story-scenes button:focus-visible {
+  border-color: var(--gold);
+  color: var(--gold);
+  outline: none;
+}
+.story-flow {
+  flex: 1;
+  min-width: 0;
+  overflow: auto;
+  padding: 8px 8px 32px;
+  scrollbar-width: thin;
+  scrollbar-color: #8fbfb4 transparent;
+}
+.flow-board {
+  position: relative;
+  margin: 0 auto;
+}
+.flow-arrows {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+.flow-arrows path {
+  fill: none;
+  stroke: #e8cc96;
+  stroke-width: 1.5;
+}
+.flow-pill {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid var(--line-strong);
+  background: rgba(12, 10, 16, 0.9);
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: inset 0 0 0 1px rgba(232, 204, 150, 0.14);
+}
+.flow-face {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 4px 18px;
+  pointer-events: none;
+}
+.flow-pill.choice,
+.flow-pill.option {
+  border-radius: 0;
+}
+.flow-pill.event {
+  border-radius: 999px;
+}
+.flow-pill.game {
+  border: 0;
+  background: rgba(232, 204, 150, 0.72);
+  box-shadow: none;
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+.flow-pill.game .flow-face {
+  width: calc(100% - 3px);
+  height: calc(100% - 3px);
+  padding: 0 46px;
+  background: rgba(12, 10, 16, 0.94);
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+.flow-pill.on,
+.flow-pill:hover,
+.flow-pill:focus-visible {
+  border-color: var(--gold);
+  color: var(--gold);
+  outline: none;
+  box-shadow: inset 0 0 0 1px var(--gold);
+}
+.flow-pill.game.on,
+.flow-pill.game:hover,
+.flow-pill.game:focus-visible {
+  background: var(--gold);
+  box-shadow: none;
+}
+.flow-pill.game.on .flow-face,
+.flow-pill.game:hover .flow-face,
+.flow-pill.game:focus-visible .flow-face {
+  color: var(--gold);
+}
+.story-detail {
+  width: 420px;
+  flex: none;
+  overflow: auto;
+}
+.story-detail-empty,
+.story-detail-card {
+  margin: 0;
+  padding: 28px 26px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(12, 10, 16, 0.82);
+}
+.story-detail-empty {
+  color: var(--muted);
+  font-size: 24px;
+  line-height: 1.5;
+}
+.story-detail-card h2 {
+  margin: 0 0 16px;
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--gold);
+}
+.story-detail-card p {
+  margin: 0;
+  color: var(--text);
+  font-size: 22px;
+  line-height: 1.6;
+}
+.story-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+.flow-pill.action {
+  border: 0;
+  background: rgba(159, 207, 224, 0.72);
+  box-shadow: none;
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+.flow-pill.action .flow-face {
+  width: calc(100% - 3px);
+  height: calc(100% - 3px);
+  padding: 0 46px;
+  background: rgba(12, 10, 16, 0.94);
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+.story-recap { flex: none; padding: 12px 18px; border: 1px solid var(--line); background: var(--panel); border-radius: 10px; font-size: 24px; max-height: 260px; overflow: auto; margin-bottom: 12px; }
+.route-return { align-self: flex-start; margin-bottom: 12px; }
+.story-detail-card .muted { margin-top: 16px; font-size: 20px; color: var(--muted); }
+.branch-hints { margin-top: 28px; padding: 18px; border: 1px solid var(--line); border-radius: 10px; font-size: 22px; line-height: 1.6; }
+.branch-hints details { margin-top: 18px; }
+.branch-hints summary,
+.story-recap summary { cursor: pointer; }

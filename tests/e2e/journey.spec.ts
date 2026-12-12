@@ -1,0 +1,76 @@
+import { test, expect } from '@playwright/test';
+import { enterAsNewPlayer, jumpTo, watchErrors, SHOTS } from './helpers';
+
+test('route inspection is separate from jumping, and the pre-jump progress can be restored', async ({ page }) => {
+  const errors = watchErrors(page);
+  await enterAsNewPlayer(page);
+  await jumpTo(page, 'chapter_0_scene_1_0', 'test_game1');
+  await page.locator('.battle-line').click();
+  await page.getByRole('button', { name: 'Declare victory', exact: true }).click();
+  await page.locator('.battle-result').getByRole('button', { name: 'Continue', exact: true }).click();
+  await expect(page.locator('.line-text')).toContainText('终极考验');
+  await page.getByRole('button', { name: 'Story routes', exact: true }).click();
+  await expect(page.locator('.story-screen')).toBeVisible();
+  await page.locator('.story-scenes button').filter({ hasText: '第一章第1幕' }).click();
+  const node = page.locator('.flow-pill.game').first();
+  await node.click();
+  await expect(page.locator('.story-detail-card')).toBeVisible();
+  await expect(page.locator('.battle-layer')).toHaveCount(0);
+  const stage = await page.locator('.stage').boundingBox();
+  const heading = await page.locator('.screen-head h1').boundingBox();
+  expect(heading!.y).toBeGreaterThanOrEqual(stage!.y);
+  await page.screenshot({ path: `${SHOTS}/26-route-inspection.png` });
+  await page.locator('.story-detail-card').getByRole('button', { name: 'Continue here', exact: true }).click();
+  await page.locator('.confirm .btn.primary').click();
+  await expect(page.locator('.battle-layer')).toBeVisible();
+  await page.locator('.battle-line').click();
+  await page.getByRole('button', { name: 'Declare defeat', exact: true }).click();
+  await page.locator('.battle-result').getByRole('button', { name: 'Continue', exact: true }).click();
+  await page.getByRole('button', { name: 'Story routes', exact: true }).click();
+  await page.getByRole('button', { name: 'Restore pre-jump progress', exact: true }).click();
+  await page.locator('.confirm .btn.primary').click();
+  await expect(page.locator('.line-text')).toContainText('终极考验');
+  await page.screenshot({ path: `${SHOTS}/25-route-restored.png` });
+  await page.keyboard.press('Enter');
+  await page.locator('.choices').getByRole('button', { name: /结束考验，继续旅程/ }).click();
+  await expect(page.locator('.line-text')).toContainText('向村庄走去');
+  await expect(page.locator('.battle-layer')).toHaveCount(0);
+  expect(errors).toEqual([]);
+});
+
+test('a reached ending shows its own title and an exploration entry', async ({ page }) => {
+  const errors = watchErrors(page);
+  await enterAsNewPlayer(page);
+  await jumpTo(page, 'chapter_0_scene_4_0', 'ending_207_9');
+  await expect(page.locator('.next-indicator')).toBeVisible();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('.ending-card')).toBeVisible();
+  await expect(page.locator('.ending-card h2')).toHaveText('消逝的光芒');
+  await expect(page.locator('.the-end')).toHaveCSS('opacity', '1');
+  await page.screenshot({ path: `${SHOTS}/27-ending-card.png` });
+  await page.getByRole('button', { name: 'Explore another path', exact: true }).click();
+  await expect(page.locator('.story-screen')).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test('full profile export and import creates a new profile with a working save', async ({ page }) => {
+  const errors = watchErrors(page);
+  await enterAsNewPlayer(page);
+  await page.getByRole('button', { name: 'New Game', exact: true }).click();
+  await expect(page.locator('.quick-menu')).toBeVisible();
+  await page.keyboard.press('F5');
+  await expect(page.locator('.toast', { hasText: 'Quick saved' })).toBeVisible();
+  await page.getByRole('button', { name: 'Config', exact: true }).click();
+  const download = page.waitForEvent('download');
+  await page.getByRole('button', { name: 'Export full profile', exact: true }).click();
+  const file = await (await download).path();
+  expect(file).toBeTruthy();
+  await page.locator('.profile-backup-controls input[type="file"]').setInputFiles(file!);
+  await page.locator('.confirm .btn.primary').click();
+  await expect(page.locator('.title-screen')).toBeVisible();
+  await expect(page.locator('.title-footer')).toContainText('Tester (2)');
+  await expect(page.getByRole('button', { name: 'Continue', exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Continue', exact: true }).click();
+  await expect(page.locator('.quick-menu')).toBeVisible();
+  expect(errors).toEqual([]);
+});

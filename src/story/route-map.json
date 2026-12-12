@@ -1,0 +1,2862 @@
+{
+  "scenes": [
+    {
+      "id": "chapter_0_scene_0",
+      "title": "序章",
+      "entry": "chapter_0_scene_0.node0"
+    },
+    {
+      "id": "chapter_0_scene_1_0",
+      "title": "第一章第1幕",
+      "entry": "chapter_0_scene_1_0.video_node_0"
+    },
+    {
+      "id": "chapter_0_scene_2_0",
+      "title": "第一章第2幕",
+      "entry": "chapter_0_scene_2_0.video_node_0"
+    },
+    {
+      "id": "chapter_0_scene_2_1",
+      "title": "第二章",
+      "entry": "chapter_0_scene_2_1.video_node_0"
+    },
+    {
+      "id": "chapter_0_scene_3_0",
+      "title": "第三章",
+      "entry": "chapter_0_scene_3_0.video_node_0"
+    },
+    {
+      "id": "chapter_0_scene_4_0",
+      "title": "终章",
+      "entry": "chapter_0_scene_4_0.video_node_0"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "chapter_0_scene_0.node0",
+      "scene": "chapter_0_scene_0",
+      "head": "node0",
+      "tail": "meet_girl",
+      "size": 42,
+      "title": "（点击或者空格可以推进剧情，长按空格可快进，按esc或者切屏可呼出暂停界面，在暂停界面可以进入设置）",
+      "lines": [
+        "？？？：准备好踏上旅程了吗？与那个女孩一起。",
+        "铁与盐混杂的味道在嘴里蔓延开来，耳畔溢满了低沉的声响。",
+        "像是滔天的巨浪击打峭壁，像是一阵永不休止的潮声。",
+        "接受着这些不知从何而来的信息，以此为基点重构自己的意识。",
+        "然后......",
+        "？：啊...您终于来了。虽然比预计的时间要稍迟一些，我在等着您醒来。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_0.ask_who_is_she",
+          "label": "你是谁？",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_0.node42",
+          "label": "......为什么要等我？",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_0.ask_who_is_she",
+      "scene": "chapter_0_scene_0",
+      "head": "ask_who_is_she",
+      "tail": "ask_who_is_she",
+      "size": 1,
+      "title": "嗯，您可以叫我光泠。出于某种原因，在这里与您相遇。",
+      "lines": [
+        "？：嗯，您可以叫我光泠。出于某种原因，在这里与您相遇。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_0.node42",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_0.node42",
+      "scene": "chapter_0_scene_0",
+      "head": "node42",
+      "tail": "node53",
+      "size": 12,
+      "title": "您真的对您的处境一无所知吗？还是说，还记得些什么？",
+      "lines": [
+        "光泠：您真的对您的处境一无所知吗？还是说，还记得些什么？",
+        "你：我不知道。",
+        "光泠：您注意到了吗？这片荒芜的土地，还有那些断壁残垣，以及尘土中无名的骸骨。",
+        "光泠：曾经一场可怕的灾难降临在这个世界。大地被烈火焚烧，天空被灰烬笼罩。",
+        "光泠：森林枯败而失去生机，海洋干涸而沉寂腐朽。",
+        "好在自己很快冷静下来，反复咀嚼思索她的语句。"
+      ],
+      "memory": {
+        "label": "初醒",
+        "summary": "醒来之后，有人问起你还记得什么。"
+      },
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_0.node54",
+          "label": "发生了什么灾难？为什么会变成这样糟糕的情况？",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_0.node54",
+      "scene": "chapter_0_scene_0",
+      "head": "node54",
+      "tail": "node77",
+      "size": 29,
+      "title": "很抱歉，关于这背后更深层次的真相，我也无法向您解释。只知道这是一场涤荡世界的灾厄。",
+      "lines": [
+        "光泠：很抱歉，关于这背后更深层次的真相，我也无法向您解释。只知道这是一场涤荡世界的灾厄。",
+        "光泠：您需要集齐三样关键之物，才可能解决这一切。",
+        "去那里得到这三样关键之物？",
+        "光泠：我会给予您指引。",
+        "它们是什么？",
+        "光泠：我会跟随您见证旅途的所有景色，陪您到最后一刻。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_1_0.video_node_0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_1_0.video_node_0",
+      "scene": "chapter_0_scene_1_0",
+      "head": "video_node_0",
+      "tail": "lightling_13_1",
+      "size": 144,
+      "title": "进入斑牛镇",
+      "lines": [
+        "进入斑牛镇",
+        "“如果因为思念太阳而终日哭泣，那么星星也将离你而去。”",
+        "模糊的记忆中出现了这样的话语，但从何而来，却无从寻觅。",
+        "但那并不重要。重要的是，我在哪里？",
+        "如海啸般狂暴的剧痛不停撕扯着我的神经，动弹不得的麻木身躯如今除了那刻骨铭心的痛楚外一无所有。",
+        "光泠：那么，您准备好接受巨石的考验了吗？"
+      ],
+      "battle": false,
+      "video": true,
+      "outs": [
+        {
+          "to": "chapter_0_scene_1_0.branch_1_1",
+          "label": "尽管来吧。",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_1_0.stone_refuse_1",
+          "label": "不，也许这是一个陷阱呢。",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_1_0.stone_refuse_1",
+      "scene": "chapter_0_scene_1_0",
+      "head": "stone_refuse_1",
+      "tail": "stone_refuse_10",
+      "size": 10,
+      "title": "也许是吧。但我们似乎也别无他法。",
+      "lines": [
+        "光泠：也许是吧。但我们似乎也别无他法。",
+        "光泠：您打算放弃吗？",
+        "你：我想我们应该试试别的方法，或者到其他地方去。",
+        "你：我可不敢冒这个风险。",
+        "光泠：实在是遗憾。不过我尊重您的选择。",
+        "光泠：嗯。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.video_node_0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_1_0.branch_1_1",
+      "scene": "chapter_0_scene_1_0",
+      "head": "branch_1_1",
+      "tail": "branch_1_19",
+      "size": 20,
+      "title": "您不会退缩的，我就知道。",
+      "lines": [
+        "光泠：您不会退缩的，我就知道。",
+        "光泠：您不会让我失望，我一直相信您。",
+        "你：看来我也不能辜负你的信任了。",
+        "光泠：嗯，我很荣幸。",
+        "光泠：跟您在一起的时候，我总是会很安心。",
+        "光泠：让我们开始吧。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_1_0.test_game1",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_1_0.test_game1",
+      "scene": "chapter_0_scene_1_0",
+      "head": "test_game1",
+      "tail": "test_game1",
+      "size": 1,
+      "title": "只有通过我的考验才能进入村庄",
+      "lines": [
+        "巨石：只有通过我的考验才能进入村庄"
+      ],
+      "battle": true,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_1_0.happy1",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_1_0.sad1",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_1_0.happy1",
+      "scene": "chapter_0_scene_1_0",
+      "head": "happy1",
+      "tail": "happy1",
+      "size": 1,
+      "title": "基础考验通过了。你可以直接进村，也可以接受难度更高的终极考验。通过后会获得额外的石系卡牌。",
+      "lines": [
+        "巨石：基础考验通过了。你可以直接进村，也可以接受难度更高的终极考验。通过后会获得额外的石系卡牌。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_1_0.test_game2",
+          "label": "接受终极考验",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_1_0.stone_trials_depart",
+          "label": "结束考验，继续旅程",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_1_0.stone_trials_depart",
+      "scene": "chapter_0_scene_1_0",
+      "head": "stone_trials_depart",
+      "tail": "stone_trials_depart",
+      "size": 1,
+      "title": "我收起卡牌，和光泠一起向村庄走去。",
+      "lines": [
+        "我收起卡牌，和光泠一起向村庄走去。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_0.video_node_0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_1_0.sad1",
+      "scene": "chapter_0_scene_1_0",
+      "head": "sad1",
+      "tail": "sad1",
+      "size": 1,
+      "title": "基础考验还未通过。准备好了就再来。",
+      "lines": [
+        "巨石：基础考验还未通过。准备好了就再来。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_1_0.test_game1",
+          "label": "回到基础考验",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_1_0.test_game2",
+      "scene": "chapter_0_scene_1_0",
+      "head": "test_game2",
+      "tail": "test_game2",
+      "size": 1,
+      "title": "迎接我的终极挑战吧",
+      "lines": [
+        "巨石：迎接我的终极挑战吧"
+      ],
+      "battle": true,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_1_0.test1",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_1_0.branch_1_21",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_1_0.test1",
+      "scene": "chapter_0_scene_1_0",
+      "head": "test1",
+      "tail": "test1",
+      "size": 1,
+      "title": "恭喜全部通过巨石的考验",
+      "lines": [
+        "恭喜全部通过巨石的考验"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_0.video_node_0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_1_0.branch_1_20",
+      "scene": "chapter_0_scene_1_0",
+      "head": "branch_1_20",
+      "tail": "branch_1_20",
+      "size": 1,
+      "title": "刹那间，一股强大的力量将我击倒在地，手心里传来剧烈的刺痛。",
+      "lines": [
+        "旁边：刹那间，一股强大的力量将我击倒在地，手心里传来剧烈的刺痛。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_1_0.branch_1_21",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_1_0.branch_1_21",
+      "scene": "chapter_0_scene_1_0",
+      "head": "branch_1_21",
+      "tail": "branch_1_21",
+      "size": 1,
+      "title": "我失败了。",
+      "lines": [
+        "你：我失败了。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_1_0.test_game2",
+          "label": "重新接受巨石的终极考验",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_1_0.branch_1_22",
+          "label": "继续前行",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_1_0.branch_1_22",
+      "scene": "chapter_0_scene_1_0",
+      "head": "branch_1_22",
+      "tail": "branch_1_32",
+      "size": 11,
+      "title": "…………",
+      "lines": [
+        "一股绝望感涌上心头。",
+        "即使已经有资格进村，我还是很难接受自己输在这里。",
+        "光泠：愣神之际，光泠跪坐在我身边，轻轻地拉起我的手。",
+        "光泠：没关系，您已经足够努力了。",
+        "我感到无比的耻辱与愤怒。",
+        "光泠：不论怎样，我会陪您继续走下去。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_0.video_node_0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_0.video_node_0",
+      "scene": "chapter_0_scene_2_0",
+      "head": "video_node_0",
+      "tail": "nursing_home_3",
+      "size": 16,
+      "title": "进入村庄",
+      "lines": [
+        "进入村庄",
+        "妈妈今天死了，但也有可能是在昨天。直到现在，我都无法确定。",
+        "养老院只是发来了一封无比简洁的电报：“令堂身故，明日下葬，节哀。",
+        "这反而让妈妈去世的日期变得更加扑朔迷离。",
+        "我想，昨天的可能性也许更大。要请假两天了。",
+        "院长：您要不要再看母亲最后一眼？"
+      ],
+      "battle": false,
+      "video": true,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_0.nursing_home_3_1",
+          "label": "好。",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_2_0.nursing_home_3_2",
+          "label": "不用了。",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_0.nursing_home_3_1",
+      "scene": "chapter_0_scene_2_0",
+      "head": "nursing_home_3_1",
+      "tail": "nursing_home_3_1_2",
+      "size": 3,
+      "title": "院长点点头，准备让我把握这最后的机会。",
+      "lines": [
+        "院长点点头，准备让我把握这最后的机会。",
+        "还是算了吧。我突然觉得有些疲倦。",
+        "院长：好吧，您说了算。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_0.ending",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_0.nursing_home_3_2",
+      "scene": "chapter_0_scene_2_0",
+      "head": "nursing_home_3_2",
+      "tail": "nursing_home_3_2_1",
+      "size": 2,
+      "title": "我感觉有些疲倦了。",
+      "lines": [
+        "你：我感觉有些疲倦了。",
+        "院长：好吧，您说了算。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_0.ending",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_0.ending",
+      "scene": "chapter_0_scene_2_0",
+      "head": "ending",
+      "tail": "altar_40_3",
+      "size": 185,
+      "title": "老实说，我是真的感到困倦，眼皮沉重。",
+      "lines": [
+        "老实说，我是真的感到困倦，眼皮沉重。",
+        "守灵的夜晚，老人们哭泣。",
+        "有人偷偷看我，似乎在等待我落泪。",
+        "我低下头，点烟，眼睛被烟呛得发酸，像要流泪，但那只是生理反应。",
+        "我：如果我哭，他们就会安心吧？",
+        "光泠：我想是这样的"
+      ],
+      "memory": {
+        "label": "困意",
+        "summary": "困意压下来，村落里的路由此分开。"
+      },
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_0.test_game3",
+          "label": "接受巫婆的考验",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_0.test_game3",
+      "scene": "chapter_0_scene_2_0",
+      "head": "test_game3",
+      "tail": "test_game3",
+      "size": 1,
+      "title": "就让我看看你的觉悟吧！",
+      "lines": [
+        "巫婆：就让我看看你的觉悟吧！"
+      ],
+      "battle": true,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_0.altar_41",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_2_0.repeat",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_0.altar_41",
+      "scene": "chapter_0_scene_2_0",
+      "head": "altar_41",
+      "tail": "altar_42_1",
+      "size": 4,
+      "title": "你战胜了巫婆。",
+      "lines": [
+        "你战胜了巫婆。",
+        "巫婆：收下吧。如今我将这始源之心交予你，就像是悲剧的开幕。",
+        "巫婆摊开手，手中是一个暗红色的心脏——不，其实是一块石头。",
+        "一块闪着暗红微光、心脏形状的石头，一块半透明、似有血液流动其中的石头。"
+      ],
+      "memory": {
+        "label": "战胜巫婆",
+        "summary": "巫婆的考验到此结束。"
+      },
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_0.altar_43_1",
+          "label": "收下",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_0.repeat",
+      "scene": "chapter_0_scene_2_0",
+      "head": "repeat",
+      "tail": "repeat",
+      "size": 1,
+      "title": "你失败了",
+      "lines": [
+        "你失败了"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_0.test_game3",
+          "label": "请重新挑战",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_0.altar_43_1",
+      "scene": "chapter_0_scene_2_0",
+      "head": "altar_43_1",
+      "tail": "altar_54",
+      "size": 12,
+      "title": "将这始源之心握在手中，隐约能感受到不息的跳动。",
+      "lines": [
+        "将这始源之心握在手中，隐约能感受到不息的跳动。",
+        "巫婆看着我接过它，发出一阵沙哑的诡异笑声，随风化作黑烟散去，无影无踪。",
+        "我们真的得到了第一个关键之物吗？",
+        "光泠：这就是真正的“始源之心”，是我们要找的第一个关键之物。",
+        "听闻此言，我不由得长舒一口气。",
+        "光泠：让我们继续，走向胜利吧。"
+      ],
+      "memory": {
+        "label": "始源之心",
+        "summary": "始源之心到了手里。"
+      },
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.video_node_0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.video_node_0",
+      "scene": "chapter_0_scene_2_1",
+      "head": "video_node_0",
+      "tail": "darkblade_56_2",
+      "size": 66,
+      "title": "齿轮之城外围",
+      "lines": [
+        "齿轮之城外围",
+        "黑色利刃如闪电般划过，火光与巨响一齐在大地上炸开。",
+        "将暗寂刀刃上的浓稠液体尽数甩下，随即手中的利刃融化为黑色液体流动。",
+        "重新凝聚为一口黑色巨炮，对准了眼前袭来的机械怪物。",
+        "随着一束强烈的光线从炮口中直冲而出，眼前的机械怪物在焰光与黑烟中粉身碎骨，化为灰烬。",
+        "你：看来一场战斗不可避免了"
+      ],
+      "memory": {
+        "label": "齿轮之城外围",
+        "summary": "故事经过齿轮之城外围。"
+      },
+      "battle": false,
+      "video": true,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.test_game1",
+          "label": "与?进行战斗",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.test_game1",
+      "scene": "chapter_0_scene_2_1",
+      "head": "test_game1",
+      "tail": "test_game1",
+      "size": 1,
+      "title": "你们肯定是“上面”派来追踪我的！",
+      "lines": [
+        "？：你们肯定是“上面”派来追踪我的！"
+      ],
+      "battle": true,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.darkblade_57",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_2_1.false_1",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.false_1",
+      "scene": "chapter_0_scene_2_1",
+      "head": "false_1",
+      "tail": "false_1",
+      "size": 1,
+      "title": "你失败了",
+      "lines": [
+        "你失败了"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.test_game1",
+          "label": "重新战斗",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.darkblade_57",
+      "scene": "chapter_0_scene_2_1",
+      "head": "darkblade_57",
+      "tail": "darkblade_103_2",
+      "size": 51,
+      "title": "你战胜了“？”。",
+      "lines": [
+        "你战胜了“？”。",
+        "？：你们......是谁？",
+        "你：我们来自外面，只不过碰巧遇见了你们的战斗。",
+        "？：外面？“齿轮”之外吗。",
+        "你：“齿轮”？",
+        "虚樹：战败的人类并没有被机械体们赶尽杀绝......因为还有更加可怕的事情......"
+      ],
+      "memory": {
+        "label": "击退追兵",
+        "summary": "追兵被击退，路暂时通了。"
+      },
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.darkblade_105",
+          "label": "还有比战败和赶尽杀绝更可怕的事情吗？",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.darkblade_105",
+      "scene": "chapter_0_scene_2_1",
+      "head": "darkblade_105",
+      "tail": "darkblade_115_1",
+      "size": 16,
+      "title": "是的。为什么获得完全胜利的机械体们没有对人类进行彻底的抹杀？",
+      "lines": [
+        "虚樹：是的。为什么获得完全胜利的机械体们没有对人类进行彻底的抹杀？",
+        "虚樹：不仅仅因为人类还有利用价值，是低廉的劳动力来源......",
+        "虚樹：也因为人类能直接成为那些机械体的能量来源——也可以叫做食物。",
+        "你：机械体还需要食物？",
+        "虚樹：这就是可怕的事情......被病毒感染后的机械体们已经不再是原本纯粹的机械体了。",
+        "虚樹：这都是因为塔的能量来自于一个同样神秘的东西——“永昼之瞳”！"
+      ],
+      "memory": {
+        "label": "机械与人类",
+        "summary": "话题转到机械体为何没有灭尽人类。"
+      },
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.darkblade_117",
+          "label": "“永昼之瞳”!?",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.darkblade_117",
+      "scene": "chapter_0_scene_2_1",
+      "head": "darkblade_117",
+      "tail": "darkblade_144",
+      "size": 31,
+      "title": "没错。塔通过吸收永昼之瞳中蕴藏的能量，才能源源不断为“齿轮”内的机械体供能。",
+      "lines": [
+        "虚樹：没错。塔通过吸收永昼之瞳中蕴藏的能量，才能源源不断为“齿轮”内的机械体供能。",
+        "虚樹：至于“永昼之瞳”来自何方，也无人知晓。只能推测出是与病毒同时期出现的。",
+        "你：现在反抗的人类，又拿什么和觉醒机械斗争？",
+        "虚樹：人类的科技并没有断绝，武器也在不断地更新迭代。",
+        "虚樹：人类能够使用自研的不被觉醒机械掌控,同时又具有一定威力的武器。",
+        "光泠：不过，既然已经知晓了这里发生的事情，你下一步作何打算？"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.darkblade_145_1",
+          "label": "我想我们也许得另作打算了。",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_2_1.darkblade_145_2",
+          "label": "那还用说，我就是为了拿下永昼之瞳而来的。",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.darkblade_145_1",
+      "scene": "chapter_0_scene_2_1",
+      "head": "darkblade_145_1",
+      "tail": "darkblade_159_1",
+      "size": 17,
+      "title": "愿闻其详。",
+      "lines": [
+        "光泠：愿闻其详。",
+        "你：我想，这里太危险了。",
+        "你：我们真的有把握能在觉醒机械掌控之下得到“永昼之瞳”吗？",
+        "你：至少我觉得不是件容易的事。",
+        "你：生命只有一次。你也听到了，",
+        "光泠：谁让我是你的同伴呢......"
+      ],
+      "memory": {
+        "label": "追问",
+        "summary": "对方要你把经过讲清楚。"
+      },
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.video_node_0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.darkblade_145_2",
+      "scene": "chapter_0_scene_2_1",
+      "head": "darkblade_145_2",
+      "tail": "darkblade_216_2_1_1",
+      "size": 94,
+      "title": "英雄可不能临阵脱逃啊！",
+      "lines": [
+        "你：英雄可不能临阵脱逃啊！",
+        "光泠：这也许不是什么轻松的事哦。",
+        "你：无人能挡我。觉醒机械也不行。",
+        "光泠：很有信心哦！那么，就开始行动吧。",
+        "在与光泠商议一番后，最终决定继续潜伏，收集情报。",
+        "与光泠交谈着，忽然发现不远处一名人类正拿着一把刀抵住喉咙，似乎是准备自我了断。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.darkblade_154_2_1",
+          "label": "袖手旁观",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_2_1.darkblade_154_2_2",
+          "label": "阻止人类的行为",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.darkblade_154_2_1",
+      "scene": "chapter_0_scene_2_1",
+      "head": "darkblade_154_2_1",
+      "tail": "darkblade_183_2_1",
+      "size": 31,
+      "title": "我对这个人有印象，他就是那个差点被干部吃掉的人！",
+      "lines": [
+        "你：我对这个人有印象，他就是那个差点被干部吃掉的人！",
+        "你：没想到他竟然做出如此极端的行径！",
+        "你：真是可悲！",
+        "你：好不容易获得了自由，竟然选择自寻短见。",
+        "你：他难道不知道，这是多么愚蠢的行为？",
+        "光泠：不过我尊重你的选择。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.video_node_0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.darkblade_154_2_2",
+      "scene": "chapter_0_scene_2_1",
+      "head": "darkblade_154_2_2",
+      "tail": "darkblade_193_2_2_1",
+      "size": 50,
+      "title": "一个闪身，将那人手中的刀夺下来。",
+      "lines": [
+        "一个闪身，将那人手中的刀夺下来。",
+        "那人似乎完全没料到有人会出手阻止，满脸惊讶。",
+        "你：嘿，冷静一点！",
+        "奴隶：你是？",
+        "奴隶：你就是那个杀了主人的黑面具！",
+        "虚樹：或许我们可以合作。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.darkblade_193_2_2_2",
+          "label": "我接受你的邀请。",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_2_1.darkblade_193_2_2_3",
+          "label": "让我考虑一下。",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.darkblade_193_2_2_2",
+      "scene": "chapter_0_scene_2_1",
+      "head": "darkblade_193_2_2_2",
+      "tail": "darkblade_193_2_2_2",
+      "size": 1,
+      "title": "很好，欢迎你们的加入。",
+      "lines": [
+        "虚樹：很好，欢迎你们的加入。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.darkblade_194_2_2_2",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.darkblade_193_2_2_3",
+      "scene": "chapter_0_scene_2_1",
+      "head": "darkblade_193_2_2_3",
+      "tail": "darkblade_193_2_2_3",
+      "size": 1,
+      "title": "没关系，现在并不需要急于决定.等你考虑好了再说也不迟。",
+      "lines": [
+        "虚樹：没关系，现在并不需要急于决定.等你考虑好了再说也不迟。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.darkblade_194_2_2_2",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.darkblade_194_2_2_2",
+      "scene": "chapter_0_scene_2_1",
+      "head": "darkblade_194_2_2_2",
+      "tail": "darkblade_281_2_2_2",
+      "size": 107,
+      "title": "我们的组织名叫“破晓”。",
+      "lines": [
+        "虚樹：我们的组织名叫“破晓”。",
+        "虚樹：不久之后，我们将会发起一次大规模进攻。",
+        "虚樹：目标是——",
+        "虚樹：齿轮之塔。",
+        "你：齿轮之塔吗。",
+        "国王：我是......所有机械体们的......"
+      ],
+      "memory": {
+        "label": "破晓",
+        "summary": "名为「破晓」的组织在这里现身。"
+      },
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.darkblade_283_2_2_2",
+          "label": "“国王”",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.darkblade_283_2_2_2",
+      "scene": "chapter_0_scene_2_1",
+      "head": "darkblade_283_2_2_2",
+      "tail": "darkblade_285_2_2",
+      "size": 3,
+      "title": "不知何处传来的钟声不断捶打着塔内的穹顶，仿佛要将屹立的机械之塔摇荡击碎。",
+      "lines": [
+        "不知何处传来的钟声不断捶打着塔内的穹顶，仿佛要将屹立的机械之塔摇荡击碎。",
+        "那早已不是能用悠扬来形容的声音，而是饱含着愤怒的轰鸣。",
+        "丧钟，为谁而鸣？"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.test_game4",
+          "label": "去击败国王吧",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.test_game4",
+      "scene": "chapter_0_scene_2_1",
+      "head": "test_game4",
+      "tail": "test_game4",
+      "size": 1,
+      "title": "成为我的奴隶吧！",
+      "lines": [
+        "国王：成为我的奴隶吧！"
+      ],
+      "battle": true,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.battle_1_1",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_2_1.battle_2_1",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.battle_1_1",
+      "scene": "chapter_0_scene_2_1",
+      "head": "battle_1_1",
+      "tail": "battle_1_49_2_1__2",
+      "size": 345,
+      "title": "你成功战胜了国王！",
+      "lines": [
+        "你成功战胜了国王！",
+        "机械之王庞大的躯体摇摇欲坠，跪倒在地，机体上满是破损，闪着电光与火花。",
+        "你：胜利了吗？",
+        "光泠：以它现在的状态，基本已经无法继续战斗了。",
+        "你：终于要结束了。",
+        "原来这就是我们一直要找的————"
+      ],
+      "memory": {
+        "label": "战胜国王",
+        "summary": "国王被击败了。"
+      },
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.battle_1_49_2_1_1_2_3",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.battle_1_49_2_1_1_2_3",
+      "scene": "chapter_0_scene_2_1",
+      "head": "battle_1_49_2_1_1_2_3",
+      "tail": "battle_1_74",
+      "size": 57,
+      "title": "还有最后一个问题......",
+      "lines": [
+        "空木錬真：还有最后一个问题......",
+        "空木錬真：请告诉我你的立场，你的信仰到底是为谁而战？",
+        "虚樹：是......志同道合的人类同胞，是这座我们不愿放弃的城市。",
+        "空木錬真：那么，你会为它排除一切障碍吗？",
+        "虚樹：我会。",
+        "只能在心底祝愿，人类与机械体，能共同创建一个美好的“齿轮”吧。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.video_node_0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.battle_2_1",
+      "scene": "chapter_0_scene_2_1",
+      "head": "battle_2_1",
+      "tail": "battle_2_1",
+      "size": 1,
+      "title": "你被国王打败了！",
+      "lines": [
+        "你被国王打败了！"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_2_1.test_game4",
+          "label": "重新挑战国王",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_2_1.battle_2_2",
+          "label": "放弃抗争",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_2_1.battle_2_2",
+      "scene": "chapter_0_scene_2_1",
+      "head": "battle_2_2",
+      "tail": "battle_2_18",
+      "size": 18,
+      "title": "如海啸般狂暴的剧痛不停撕扯着神经。",
+      "lines": [
+        "如海啸般狂暴的剧痛不停撕扯着神经。",
+        "动弹不得的麻木身躯如今除了那刻骨铭心的痛楚外一无所有。",
+        "将要崩塌的意识忽明忽灭，所幸这已足以让自己回想起到底发生了什么。",
+        "是了，我的身躯被无情地撕碎，惟有仅剩的半截残躯还吊着最后一口气。",
+        "被硬生生扯断的手臂已不知被丢弃至哪里，零碎的肢干被宣告永远与我分离。",
+        "YOU ARE DEAD."
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_0.node0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.video_node_0",
+      "scene": "chapter_0_scene_3_0",
+      "head": "video_node_0",
+      "tail": "mountain_20",
+      "size": 21,
+      "title": "诡异的山林间",
+      "lines": [
+        "诡异的山林间",
+        "夜幕沉沉，群山如兽，静默间张开漆黑的獠牙。",
+        "月华如练，入夜深宵，寒气凛冽。",
+        "谷风刺骨，若有呼号。",
+        "枯木横生，枝桠扭曲。",
+        "光泠用双手轻轻拍了拍我的脸。"
+      ],
+      "battle": false,
+      "video": true,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_21_1",
+          "label": "呃啊，你的力量让我感到无比的恐惧。",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.mountain_21_2",
+          "label": "呵呵，恶鬼尚且不怕，怎么会怕你。",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_21_1",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_21_1",
+      "tail": "mountain_31_6",
+      "size": 18,
+      "title": "看来你也是个邪恶的家伙。",
+      "lines": [
+        "光泠：看来你也是个邪恶的家伙。",
+        "你：终于还是瞒不住了么？",
+        "手里的暗寂化为黑色利爪，在空中挥舞。",
+        "你：我，就是黑暗！",
+        "光泠：演得不像。",
+        "光泠：走啦。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_35",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_21_2",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_21_2",
+      "tail": "mountain_34_5",
+      "size": 17,
+      "title": "哦？总有些事物，是比恶鬼更可怖的。",
+      "lines": [
+        "光泠：哦？总有些事物，是比恶鬼更可怖的。",
+        "你：我相信你会站在我这边的，对吧？",
+        "光泠：当然。",
+        "你：既然同我站在一起，那就算你真的是魔鬼，我也不会怕你。",
+        "你：在你身边，纷扰的黑夜也会变成宁静的清晨。",
+        "不施脂粉的肌肤，真好像剥去外皮的百合的球根或洋葱一样鲜美细嫩，甚至连脖子都是白里透红，看着十分净丽。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_35",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_35",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_35",
+      "tail": "mountain_92",
+      "size": 64,
+      "title": "与光泠交谈着前进，忽然隐约感知到远方传来危险的味道。",
+      "lines": [
+        "与光泠交谈着前进，忽然隐约感知到远方传来危险的味道。",
+        "你：小心。",
+        "一股黑雾笼罩而来，夹杂着不祥的气息。",
+        "光泠轻轻挥手，一层光屏挡在黑雾前，却直接被这股黑雾吞噬。",
+        "你：来者不善。",
+        "梅菲斯特：与我同行，你并非坠入黑暗，你只是......睁开了眼睛。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_93_1",
+          "label": "也许......你说得对。或许这一切根本毫无意义。",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.mountain_93_2",
+          "label": "惟有前行，才能超越。",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_93_1",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_93_1",
+      "tail": "mountain_110_1_dead",
+      "size": 21,
+      "title": "脑海里回荡着梅菲斯特的话语。",
+      "lines": [
+        "脑海里回荡着梅菲斯特的话语。",
+        "不久前还坚信不疑的信条，此刻想来却空洞得令人发笑。",
+        "你：一次又一次地抵挡潮水，明知它终将漫过一切？",
+        "你：所谓的壮丽，在永恒的空无面前，岂非连一瞬的涟漪都算不上？",
+        "你：也许.....你是对的。",
+        "YOU ARE DEAD."
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_0.node0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_93_2",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_93_2",
+      "tail": "mountain_112_2",
+      "size": 25,
+      "title": "心怀决意，向梅菲斯特作出回应。",
+      "lines": [
+        "心怀决意，向梅菲斯特作出回应。",
+        "你：你这“永远否定的精灵”，你的智慧固然深邃，却如冰般寒冷，如夜般死寂！",
+        "你：你向我揭示的，并非终极的真理，只是真理投下的阴影！",
+        "向前一步，以凛然的目光看着梅菲斯特。",
+        "你：你言说空无为万物归宿，便断言过程毫无价值？",
+        "梅菲斯特：就让我看看吧！信念的血肉能否抵御深渊的利齿！"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.test_game4",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.test_game4",
+      "scene": "chapter_0_scene_3_0",
+      "head": "test_game4",
+      "tail": "test_game4",
+      "size": 1,
+      "title": "我将亲手撕碎你那可笑的意志！",
+      "lines": [
+        "梅菲斯特：我将亲手撕碎你那可笑的意志！"
+      ],
+      "battle": true,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.victory",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.fail",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.victory",
+      "scene": "chapter_0_scene_3_0",
+      "head": "victory",
+      "tail": "victory",
+      "size": 1,
+      "title": "你成功战胜了死神",
+      "lines": [
+        "你成功战胜了死神"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_114_2_2",
+          "label": "继续前进",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.fail",
+      "scene": "chapter_0_scene_3_0",
+      "head": "fail",
+      "tail": "fail",
+      "size": 1,
+      "title": "你失败了",
+      "lines": [
+        "你失败了"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.test_game4",
+          "label": "请重新挑战",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.mountain_114_2_1",
+          "label": "安详离世",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_114_2_1",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_114_2_1",
+      "tail": "mountain_117_2_1_dead",
+      "size": 5,
+      "title": "被巨大的冲击力震飞，重重地甩在地上，眼前只剩下一片虚无。",
+      "lines": [
+        "被巨大的冲击力震飞，重重地甩在地上，眼前只剩下一片虚无。",
+        "梅菲斯特的黑影向我席卷而来，彻底包裹了我。",
+        "在这片死寂的黑暗的空间中，惟有梅菲斯特的话语在耳边回响。",
+        "梅菲斯特：就此安眠......无梦地安眠......",
+        "YOU ARE DEAD."
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_0.node0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_114_2_2",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_114_2_2",
+      "tail": "mountain_139_2_2",
+      "size": 36,
+      "title": "融合光泠的力量的暗寂刺穿了梅菲斯特的咽喉。",
+      "lines": [
+        "融合光泠的力量的暗寂刺穿了梅菲斯特的咽喉。",
+        "你：你本人就像你的话语一样软弱无力。",
+        "瞬息之间，将梅菲斯特的身躯四分五裂，化为飘散的黑烟。",
+        "梅菲斯特：怀疑已在心中扎根，虚无将会张开怀抱。",
+        "梅菲斯特的头颅依旧在地上蠕动。他的面容上泛起了悲悯。",
+        "光泠：啊，我们所寻之物，也应当在这门后了。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_140_2_2_1",
+          "label": "等等。",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.mountain_140_2_2_2",
+          "label": "走吧。我会斩断一切阻碍。",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_140_2_2_1",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_140_2_2_1",
+      "tail": "mountain_151_2_2_1",
+      "size": 12,
+      "title": "我觉得还是太危险了。",
+      "lines": [
+        "你：我觉得还是太危险了。",
+        "你：回想起梅菲斯特的话，我总觉得有问题。",
+        "你：说不定门后正是梅菲斯特为我们精心设计的陷阱，想要我们踏入。",
+        "光泠：“我将永远地肯定下去，直至时间的尽头。”",
+        "光泠：这可是你说的话。",
+        "光泠：就让我看看，你所做出的选择，会导向何种结局吧。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.video_node_0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_140_2_2_2",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_140_2_2_2",
+      "tail": "mountain_149_2_2_2",
+      "size": 12,
+      "title": "将暗寂化为黑色巨炮，在光芒中轰飞了青铜门上的锁链。",
+      "lines": [
+        "将暗寂化为黑色巨炮，在光芒中轰飞了青铜门上的锁链。",
+        "随后又将暗寂化为黑色巨拳，跃至空中一把甩下。",
+        "轰隆隆！在巨力的击打下，沉重的青铜门应声而开。",
+        "你：走吧。",
+        "进入门后，发现内部别有洞天。门后的世界比想象中的要宽广，也不像原本预想的那样黑暗。",
+        "光泠：听上去不是什么好事啊。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.test_game5",
+          "label": "与鬼怪发生战斗",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.test_game5",
+      "scene": "chapter_0_scene_3_0",
+      "head": "test_game5",
+      "tail": "test_game5",
+      "size": 1,
+      "title": "鎴戜滑浼氬湪浣犱滑鐨勫潫澶翠笂韫﹁开銆�",
+      "lines": [
+        "鬼怪：鎴戜滑浼氬湪浣犱滑鐨勫潫澶翠笂韫﹁开銆�"
+      ],
+      "battle": true,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.victory_1",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.fail_1",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.victory_1",
+      "scene": "chapter_0_scene_3_0",
+      "head": "victory_1",
+      "tail": "mountain_176",
+      "size": 44,
+      "title": "你战胜了鬼怪",
+      "lines": [
+        "你战胜了鬼怪",
+        "片刻之后，袭来的恶鬼尽数被斩杀。",
+        "恶鬼的尸体却化作一团黑雾聚集在一起，突然向我们席卷而来。",
+        "然而，正欲防御，黑雾却又不见踪影。",
+        "你：有点神秘。",
+        "你：真是可怕的力量。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_177_2",
+          "label": "我们得好好想想，怎么面对这个前所未有的强敌。",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.mountain_177_1",
+          "label": "该到此为止了。",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.fail_1",
+      "scene": "chapter_0_scene_3_0",
+      "head": "fail_1",
+      "tail": "fail_1",
+      "size": 1,
+      "title": "你失败了",
+      "lines": [
+        "你失败了"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.test_game5",
+          "label": "重新挑战",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_177_1",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_177_1",
+      "tail": "mountain_203_1",
+      "size": 38,
+      "title": "内心感到前所未有的恐惧，却没有发现一团黑雾在周围浮现。",
+      "lines": [
+        "内心感到前所未有的恐惧，却没有发现一团黑雾在周围浮现。",
+        "你：差一点，就要栽在这了。",
+        "惊魂未定，大口喘息着，全然没有发觉自己吸进了大片黑雾。",
+        "你：你差点就死了。我也是。",
+        "越是回想刚才的情景，就越是感到一阵后怕。",
+        "光泠：谁让我是你的同伴呢？"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.video_node_0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_177_2",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_177_2",
+      "tail": "mountain_196_2",
+      "size": 25,
+      "title": "看来你并没有被吓退。",
+      "lines": [
+        "光泠：看来你并没有被吓退。",
+        "你：有你在身边，就不怕。",
+        "你：我相信，一定有办法实现我们的目标的。",
+        "光泠：干劲十足嘛。",
+        "光泠：那么，你有什么想法吗？",
+        "你：来吧，你这家伙。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.test_game6",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_197_2_3",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_197_2_3",
+      "tail": "mountain_216_2_3",
+      "size": 19,
+      "title": "啊啊啊啊啊啊——",
+      "lines": [
+        "恶魂：啊啊啊啊啊啊——",
+        "恶魂爆发出尖锐刺耳的惨叫。",
+        "暗寂化为黑色巨炮，对准了恶魂。",
+        "你：由我来献上终曲。",
+        "轰！！！猛烈的光线从暗寂中直冲而出，爆发出强大的威力。",
+        "爆发出刺耳的悲鸣，一个恶魂瞬间吞噬了掉落的暗紫色泪滴，以侵蚀之力想要化其为无物。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_217_2_3",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_197_2_1",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_197_2_1",
+      "tail": "mountain_206_2_1_dead",
+      "size": 13,
+      "title": "战斗并不像想象中的那样顺利。",
+      "lines": [
+        "战斗并不像想象中的那样顺利。",
+        "你：呃啊！",
+        "一个不慎，恶魂伸出的触手洞穿了胸膛。",
+        "刹那间，生命沿着触手从身体中流逝，化作了虚无。",
+        "砰！",
+        "YOU ARE DEAD."
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_0.node0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_197_2_2",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_197_2_2",
+      "tail": "mountain_248_2_2",
+      "size": 60,
+      "title": "战斗并不像想象中的那样顺利。",
+      "lines": [
+        "战斗并不像想象中的那样顺利。",
+        "你：呃啊！",
+        "一个不慎，恶魂伸出的触手洞穿了胸膛。",
+        "刹那间，生命沿着触手从身体中流逝，化作了虚无。",
+        "砰！",
+        "？？？：对了，在这里的日子，过得还开心吗？"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_249_2_2_2",
+          "label": "挺开心的。",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.mountain_249_2_2_1",
+          "label": "马马虎虎。",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_249_2_2_1",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_249_2_2_1",
+      "tail": "mountain_249_2_2_1",
+      "size": 1,
+      "title": "是吗？",
+      "lines": [
+        "？？？：是吗？"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_250_2_2",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_249_2_2_2",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_249_2_2_2",
+      "tail": "mountain_249_2_2_2",
+      "size": 1,
+      "title": "是吗？太好了。",
+      "lines": [
+        "？？？：是吗？太好了。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_250_2_2",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_250_2_2",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_250_2_2",
+      "tail": "mountain_261_2_2",
+      "size": 14,
+      "title": "她不知为何开始反问过来。",
+      "lines": [
+        "她不知为何开始反问过来。",
+        "自己并没有多想，毕竟，把昏迷的自己救起这件事情，在镇上引起了不小的轰动。",
+        "这名少女很可能是在那时认识自己的。",
+        "正因如此，自己对她没有抱有任何印象，也是正常的。",
+        "？？？：那么，我是时候该离开了。",
+        "你：是错觉吧。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": null,
+          "label": null,
+          "end": true
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_217_2_3",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_217_2_3",
+      "tail": "mountain_217_2_3",
+      "size": 1,
+      "title": "而另一个恶魂，却径直冲向了光泠所在的方向！先挡住攻击，还是冒险抢攻？留给我的时间只够作出一个决定。",
+      "lines": [
+        "而另一个恶魂，却径直冲向了光泠所在的方向！先挡住攻击，还是冒险抢攻？留给我的时间只够作出一个决定。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_218_2_3_1",
+          "label": "先去保护光泠。（获得“并肩守护”：防御反击）",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.mountain_218_2_3_2",
+          "label": "先去夺取泪滴。（获得“孤注锋芒”：以伤换攻）",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_218_2_3_1",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_218_2_3_1",
+      "tail": "resolve_shared_guard",
+      "size": 13,
+      "title": "可恶啊！",
+      "lines": [
+        "你：可恶啊！",
+        "你：咬咬牙，还是决定先保证光泠的周全。",
+        "将暗寂化为一杆黑色长棍，紧接着立棍而起，借着棍势弹向恶魂。",
+        "在半空中，又顺势把暗寂化为一把黑色盾牌，借势一扔，砸向恶魂。",
+        "你：你这鬼东西，别想动我的光泠！",
+        "光泠：你守住我身前，我就替你照亮反击的空隙。别急，我们一起接住它。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.protect_resolve_trial",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.protect_resolve_trial",
+      "scene": "chapter_0_scene_3_0",
+      "head": "protect_resolve_trial",
+      "tail": "protect_resolve_trial",
+      "size": 1,
+      "title": "暗寂的护刃与光泠的力量同时展开。恶魂的吐息迎面压来。",
+      "lines": [
+        "暗寂的护刃与光泠的力量同时展开。恶魂的吐息迎面压来。"
+      ],
+      "battle": true,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.protect_resolve_won",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.protect_resolve_failed",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.protect_resolve_won",
+      "scene": "chapter_0_scene_3_0",
+      "head": "protect_resolve_won",
+      "tail": "mountain_245_2_3_1",
+      "size": 23,
+      "title": "你刚才留给我的位置，我记住了。接下来，我也会守住你的身后。",
+      "lines": [
+        "光泠：你刚才留给我的位置，我记住了。接下来，我也会守住你的身后。",
+        "轰！",
+        "侵蚀的吐息冲击到暗寂上，却被尽数消解。",
+        "发出一声不甘的尖啸，恶魂迅速逃走，向另一个恶魂的方向飞去。",
+        "向光泠点了点头，便飞身追去。",
+        "你：代表牺牲与救赎的暗紫色泪滴——"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_246_2_3_1",
+          "label": "终焉之泪（Tear of Terminus）！",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.protect_resolve_failed",
+      "scene": "chapter_0_scene_3_0",
+      "head": "protect_resolve_failed",
+      "tail": "protect_resolve_failed",
+      "size": 1,
+      "title": "护刃被震散，光泠拉着我退开半步。恶魂还在逼近，我们需要重新找准配合的时机。",
+      "lines": [
+        "护刃被震散，光泠拉着我退开半步。恶魂还在逼近，我们需要重新找准配合的时机。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.protect_resolve_trial",
+          "label": "重新配合，继续挡住它。",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.resolve_reconsider",
+          "label": "返回刚才的分歧，重新决定。",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_246_2_3_1",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_246_2_3_1",
+      "tail": "mountain_258_2_3_1",
+      "size": 19,
+      "title": "没想到恶魂竟然没有将它毁掉。",
+      "lines": [
+        "你：没想到恶魂竟然没有将它毁掉。",
+        "你：也许是光泠给我的力量保全了它。",
+        "不过，不管怎样，最后还是成功将它拿到手了。",
+        "暗紫色的终焉之泪并不是坚硬而稳定的形态。",
+        "而是质地柔软且覆有纹理、形态不定的，透露着一种苍凉与破碎感。",
+        "光泠：无论是无路可通的大海，还是梦想不及的海滨，我都愿与你一同。"
+      ],
+      "memory": {
+        "label": "遗物尚在",
+        "summary": "恶魂没有毁掉那样东西。"
+      },
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.video_node_0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_218_2_3_2",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_218_2_3_2",
+      "tail": "resolve_seize_momentum",
+      "size": 5,
+      "title": "不管了，先把关键之物拿到手再说！",
+      "lines": [
+        "你：不管了，先把关键之物拿到手再说！",
+        "来不及往光泠那边看一眼。",
+        "将暗寂化为一杆黑色长棍，紧接着立棍而起，借着棍势弹向恶魂与泪滴。",
+        "在半空中，又顺势把暗寂化为一把黑色长戟，借势一扔，刺向恶魂。",
+        "暗寂随前冲的意志收成一道锋芒。它能抢出更快的一击，却要由我自己的身体承担代价。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.seize_resolve_trial",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.seize_resolve_trial",
+      "scene": "chapter_0_scene_3_0",
+      "head": "seize_resolve_trial",
+      "tail": "seize_resolve_trial",
+      "size": 1,
+      "title": "退路在身后合拢。我要在恶魂吞尽泪滴之前，打穿眼前的阻挡！",
+      "lines": [
+        "你：退路在身后合拢。我要在恶魂吞尽泪滴之前，打穿眼前的阻挡！"
+      ],
+      "battle": true,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.seize_resolve_won",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.seize_resolve_failed",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.seize_resolve_won",
+      "scene": "chapter_0_scene_3_0",
+      "head": "seize_resolve_won",
+      "tail": "mountain_237_2_3_2",
+      "size": 22,
+      "title": "长戟终于压过了恶魂的防备。疼痛仍在，却也让我记住了这种抢攻的代价。",
+      "lines": [
+        "长戟终于压过了恶魂的防备。疼痛仍在，却也让我记住了这种抢攻的代价。",
+        "长戟刺穿了恶魂的同时，又一把抓住，脚下发力，握着长戟冲刺向前，将恶魂在地上拖拽了一路，最后狠狠地插在了岩壁之中。",
+        "恶魂妄图进行最后的挣扎。",
+        "你：给我！",
+        "踩在恶魂扭曲的躯体上，用饱含力量的一拳直朝恶魂挥去。",
+        "你：嗯？"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_238_2_3_2_2",
+          "label": "毁掉“蚀心刃”",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.mountain_238_2_3_2_1",
+          "label": "捡起“蚀心刃”",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.seize_resolve_failed",
+      "scene": "chapter_0_scene_3_0",
+      "head": "seize_resolve_failed",
+      "tail": "seize_resolve_failed",
+      "size": 1,
+      "title": "强行前冲的身体先一步失去了力气。我借着长戟撑住地面，仍有重新判断的余地。",
+      "lines": [
+        "强行前冲的身体先一步失去了力气。我借着长戟撑住地面，仍有重新判断的余地。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.seize_resolve_trial",
+          "label": "重新蓄势，再试一次。",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.resolve_reconsider",
+          "label": "返回刚才的分歧，重新决定。",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.resolve_reconsider",
+      "scene": "chapter_0_scene_3_0",
+      "head": "resolve_reconsider",
+      "tail": "resolve_reconsider",
+      "size": 1,
+      "title": "回到作出决定的那一刻。这一次，要先守住什么？",
+      "lines": [
+        "回到作出决定的那一刻。这一次，要先守住什么？"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_217_2_3",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_238_2_3_2_1",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_238_2_3_2_1",
+      "tail": "mountain_238_2_3_2_1",
+      "size": 1,
+      "title": "拿起匕首的一瞬，脑海中就出现了它的名字。",
+      "lines": [
+        "拿起匕首的一瞬，脑海中就出现了它的名字。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_239_2_3_2_1",
+          "label": "蚀心刃（Cor Corrumpens）!",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_239_2_3_2_1",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_239_2_3_2_1",
+      "tail": "mountain_243_2_3_2_1",
+      "size": 5,
+      "title": "从蚀心刃中溢散出一种奇异的能量，让我感到一股神清气爽，精神焕发。",
+      "lines": [
+        "从蚀心刃中溢散出一种奇异的能量，让我感到一股神清气爽，精神焕发。",
+        "你：好东西，我收下了。。",
+        "黑白交杂的烟气渐渐没入身体，此刻却如同重获新生般，浑身充满了崭新的力量。",
+        "你：哈哈哈哈！！！。",
+        "一阵压抑不住的狂笑后，向另一个恶魂的方向走去。"
+      ],
+      "memory": {
+        "label": "蚀心刃",
+        "summary": "蚀心刃里涌出一股力量。"
+      },
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_244_2_3_2",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_238_2_3_2_2",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_238_2_3_2_2",
+      "tail": "mountain_243_2_3_2_2",
+      "size": 6,
+      "title": "将暗寂化为硕大的黑色拳头，狠狠地从半空中砸下。",
+      "lines": [
+        "将暗寂化为硕大的黑色拳头，狠狠地从半空中砸下。",
+        "砰！",
+        "地上的匕首瞬间被砸成了碎片。",
+        "你：这种东西，我不需要。",
+        "黑白交杂的烟气逐渐散去。",
+        "连看也不看一眼，利落地转身，收回暗寂，就向另一个恶魂的方向走去，只留下一地狼藉。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_244_2_3_2",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.mountain_244_2_3_2",
+      "scene": "chapter_0_scene_3_0",
+      "head": "mountain_244_2_3_2",
+      "tail": "mountain_261_2_3_2",
+      "size": 20,
+      "title": "你......",
+      "lines": [
+        "光泠：你......",
+        "你：我很好，谢谢。",
+        "你：倒是你，还好吗？",
+        "光泠：不算太差。",
+        "光泠：勉强解决掉了那个恶魂分身。",
+        "轻轻靠在光泠身上，心里却一阵翻江倒海，久久不能平息。"
+      ],
+      "memory": {
+        "label": "光泠开口",
+        "summary": "光泠在这里对你说了一句话。"
+      },
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.video_node_0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_3_0.test_game6",
+      "scene": "chapter_0_scene_3_0",
+      "head": "test_game6",
+      "tail": "test_game6",
+      "size": 1,
+      "title": "吃掉你们",
+      "lines": [
+        "恶魂：吃掉你们"
+      ],
+      "battle": true,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_3_0.mountain_197_2_3",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.mountain_197_2_2",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_3_0.mountain_197_2_1",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.video_node_0",
+      "scene": "chapter_0_scene_4_0",
+      "head": "video_node_0",
+      "tail": "resolve_memory",
+      "size": 2,
+      "title": "重返斑牛镇的路上",
+      "lines": [
+        "重返斑牛镇的路上"
+      ],
+      "memory": {
+        "label": "重返斑牛镇",
+        "summary": "路转回斑牛镇。"
+      },
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.resolve_memory_guard",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_4_0.resolve_memory_seize",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_4_0.video_node",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.resolve_memory_guard",
+      "scene": "chapter_0_scene_4_0",
+      "head": "resolve_memory_guard",
+      "tail": "resolve_memory_guard",
+      "size": 1,
+      "title": "洞窟里，你先回到了我身前。这一次，也别把所有攻击都独自接下。我已经知道该怎样与你并肩了。",
+      "lines": [
+        "光泠：洞窟里，你先回到了我身前。这一次，也别把所有攻击都独自接下。我已经知道该怎样与你并肩了。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.video_node",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.resolve_memory_seize",
+      "scene": "chapter_0_scene_4_0",
+      "head": "resolve_memory_seize",
+      "tail": "resolve_memory_seize",
+      "size": 1,
+      "title": "我还记得你冲向泪滴时的样子。最后一战里，你可以继续抢攻；也请记住，停下来喘一口气的时候，我还在。",
+      "lines": [
+        "光泠：我还记得你冲向泪滴时的样子。最后一战里，你可以继续抢攻；也请记住，停下来喘一口气的时候，我还在。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.video_node",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.video_node",
+      "scene": "chapter_0_scene_4_0",
+      "head": "video_node",
+      "tail": "battle_shadow_4_2",
+      "size": 56,
+      "title": "播放视频",
+      "lines": [
+        "人类之所以伟大，正在于他是一座桥梁而非目的：",
+        "人类之所以可爱，正在于他是一个跨越的过程而非结果。",
+        "？：你可曾听闻过，精神的三种变形？",
+        "？：人并非终点，而是一座桥梁。",
+        "？：桥的彼端，伫立着名为“超人”的未来。",
+        "对这飞袭而来的黑红之影，自己并不感到陌生，因为那是——"
+      ],
+      "battle": false,
+      "video": true,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.battle_shadow_5",
+          "label": "另一把暗寂？",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.battle_shadow_5",
+      "scene": "chapter_0_scene_4_0",
+      "head": "battle_shadow_5",
+      "tail": "battle_shadow_27",
+      "size": 29,
+      "title": "那黑红之影，与自己的暗寂长得别无二致。唯一不同的是,自己的暗寂上布满着闪着金色的纹路；",
+      "lines": [
+        "那黑红之影，与自己的暗寂长得别无二致。唯一不同的是,自己的暗寂上布满着闪着金色的纹路；",
+        "而那人手中的“暗寂”，纹理中却闪着猩红之光，弥散着一种嗜血的邪气。",
+        "而这个人——没有脸？",
+        "并不是在怒斥那人不要脸面，而是他那原本应该映照灵魂的面部确确实实是一片空无。",
+        "——没有眉眼，没有鼻子，也没有嘴巴。",
+        "光泠：惟有叩问自己的内心，才能寻找到答案。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.battle_shadow_28_1",
+          "label": "你真的没有在欺骗我吗？",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_4_0.battle_shadow_28_2",
+          "label": "我会努力去追寻这一切的真相。",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.battle_shadow_28_1",
+      "scene": "chapter_0_scene_4_0",
+      "head": "battle_shadow_28_1",
+      "tail": "battle_shadow_32_1",
+      "size": 5,
+      "title": "或者说，这一切，到底是不是对我的愚弄？",
+      "lines": [
+        "你：或者说，这一切，到底是不是对我的愚弄？",
+        "你：我像个小丑一样，只是在舞台上表演戏耍供人取乐？",
+        "光泠：恕我无法直接回答",
+        "光泠：你才是故事的主角。至于你做出怎样的选择，我不会干涉。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.battle_shadow_33",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_4_0.battle_shadow_33_1",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.battle_shadow_33",
+      "scene": "chapter_0_scene_4_0",
+      "head": "battle_shadow_33",
+      "tail": "battle_shadow_51_3",
+      "size": 38,
+      "title": "少女的使命是为何呢？世界的真相又为何呢？",
+      "lines": [
+        "少女的使命是为何呢？世界的真相又为何呢？",
+        "在跨过漫长的旅途后，依旧没能得到任何答案。",
+        "种种猜疑在心底里爆发，或许，不该再由她摆布自己的命运了……",
+        "你：我早就觉得，这一切有问题了。",
+        "你：莫名其妙地把一无所知的我带上这样的道路，你一定也是个满嘴谎言的家伙。",
+        "直至，再次将自己彻底吞没。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.battle_shadow_52",
+          "label": "......",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.battle_shadow_52",
+      "scene": "chapter_0_scene_4_0",
+      "head": "battle_shadow_52",
+      "tail": "battle_shadow_60",
+      "size": 16,
+      "title": "没想到，居然会迎来这样的结局……分歧是在哪里出现的……？",
+      "lines": [
+        "？？？：没想到，居然会迎来这样的结局……分歧是在哪里出现的……？",
+        "？？？：这样一来，一切就不得不从头开始了。",
+        "？？？：不过，“旅途”还能继续。只要灾厄还停留于此，残存的低语就不会消逝。",
+        "？？？：所以，拜托了，“光泠”。让那个人结束灾厄……放弃无谓的挣扎。",
+        "？？？：为了能让那个人一直停留在这里。",
+        "破败的废墟里，少女再一次，朝成为白纸的你露出微笑。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": null,
+          "label": null,
+          "end": true
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.battle_shadow_33_1",
+      "scene": "chapter_0_scene_4_0",
+      "head": "battle_shadow_33_1",
+      "tail": "battle_shadow_40_1",
+      "size": 8,
+      "title": "你说得对，这一切只能由我自己决定。",
+      "lines": [
+        "你：你说得对，这一切只能由我自己决定。",
+        "你：希望我真的能走上正确的道路吧。",
+        "光泠：但愿如此。",
+        "你：抱歉，也许我真不该这样怀疑你。",
+        "光泠：没关系，我能理解你的心情。",
+        "光泠：希望我们相处的每一刻时光，都能成为支撑彼此内心的力量。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.ending_1",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.battle_shadow_28_2",
+      "scene": "chapter_0_scene_4_0",
+      "head": "battle_shadow_28_2",
+      "tail": "battle_shadow_32_2",
+      "size": 6,
+      "title": "谜题的答案，可不会主动送上门来啊。",
+      "lines": [
+        "你：谜题的答案，可不会主动送上门来啊。",
+        "你：只要寒冷与黑夜还在，篝火就要继续燃烧。",
+        "你：只要灾厄仍在世界上蔓延，我就会继续前进。",
+        "光泠：不要问篝火该不该燃烧，先问寒冷黑暗在不在。",
+        "光泠：不要问正义该不该祭奠，先问人间不平还在不在。",
+        "光泠：相信你一定会迎来你所期望的结局。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.ending_1",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_1",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_1",
+      "tail": "ending_1",
+      "size": 1,
+      "title": "请让我与你同行，一同见证那未知的未来吧。",
+      "lines": [
+        "光泠：请让我与你同行，一同见证那未知的未来吧。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.ending_1_3",
+          "label": "但我更想要依靠人类自己的力量。",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_4_0.ending_1_4",
+          "label": "我想和你处于相同的时间，看向相同的世界。",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_1_3",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_1_3",
+      "tail": "ending_45_3",
+      "size": 102,
+      "title": "人类......自己的力量？",
+      "lines": [
+        "光泠：人类......自己的力量？",
+        "你：即使已经在一起相处了这么久，我还是看不透你。",
+        "你：但我能清晰地察觉到，你与我，不一样。",
+        "你：你身上流动的，是不属于人类的力量。",
+        "你：虽然纯净、圣洁，看上去和这个世界上正在发生的一切污浊的灾厄都大相径庭。",
+        "这便是————"
+      ],
+      "memory": {
+        "label": "人类之力",
+        "summary": "话题落到人类自己的力量上。"
+      },
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.ending_46_3",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_46_3",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_46_3",
+      "tail": "ending_114_3",
+      "size": 70,
+      "title": "空气骤然凝固，废墟仿佛因祂的出现而失去了重量，整个世界都陷入停滞。",
+      "lines": [
+        "空气骤然凝固，废墟仿佛因祂的出现而失去了重量，整个世界都陷入停滞。",
+        "废墟彻底崩裂，万千裂缝如蛛网般蔓延，将整片世界分割成破碎的碎片。",
+        "你：呼——",
+        "你：前所未有的强敌吗，真是可怕。",
+        "面前是永无止境的毁灭之渊，是永无取胜机会的究极黑暗。",
+        "被灾厄之主流放至无尽虚无之中的你，惟有孤独与黑暗永恒作伴。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": null,
+          "label": null,
+          "end": true
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_1_4",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_1_4",
+      "tail": "ending_16_4_2",
+      "size": 62,
+      "title": "世上没有谁是完美的，相互扶持着走下去，这就是名为人生的游戏。",
+      "lines": [
+        "你：世上没有谁是完美的，相互扶持着走下去，这就是名为人生的游戏。",
+        "光泠：我会一直在这里，就在你的身边，无论有什么需要或者想法都可以告诉我。",
+        "你：谢谢你，你总是能在关键时刻给予我力量。",
+        "你：我会拼尽全力，终结一切灾厄的。",
+        "光泠：这个时候，应该说我们.....之类的复数形式哦！",
+        "这便是——"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.ending_17_4",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_17_4",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_17_4",
+      "tail": "ending_31_4",
+      "size": 15,
+      "title": "空气骤然凝固，废墟仿佛因祂的出现而失去了重量，整个世界都陷入停滞。",
+      "lines": [
+        "空气骤然凝固，废墟仿佛因祂的出现而失去了重量，整个世界都陷入停滞。",
+        "废墟彻底崩裂，万千裂缝如蛛网般蔓延，将整片世界分割成破碎的碎片。",
+        "光泠：看来这是最后的战斗了。",
+        "光泠：可敌人也是前所未有的强大。",
+        "光泠：你感到害怕了吗？",
+        "你：好了，来细数你的罪恶吧！"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.ending_32_5",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_4_0.test_game8",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.test_game8",
+      "scene": "chapter_0_scene_4_0",
+      "head": "test_game8",
+      "tail": "test_game8",
+      "size": 1,
+      "title": "我会亲手将你打入深渊。",
+      "lines": [
+        "灾厄之主：我会亲手将你打入深渊。"
+      ],
+      "battle": true,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.ending_33_6",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_4_0.ending_33_4",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_33_4",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_33_4",
+      "tail": "ending_103_4",
+      "size": 79,
+      "title": "漆黑的火焰燃烧在废墟之上，天地的裂痕不断扩大，宛如整个世界都在坠落。",
+      "lines": [
+        "漆黑的火焰燃烧在废墟之上，天地的裂痕不断扩大，宛如整个世界都在坠落。",
+        "灾厄之主伫立在破碎的天穹之下，身躯比群山更庞大，面孔在骷髅与虚无之间变幻。",
+        "你：真的，到此为止了吗......",
+        "奄奄一息地倒在废墟之上，眼前是不断崩毁的天地，还有那可怕的敌人。",
+        "强行支撑起身体来，剧烈地喘着粗气，冷眼望向灾厄之主。",
+        "当废墟中的尘埃再次落定，唯有那名微笑的少女，成为你轮回中唯一不变的起点。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": null,
+          "label": null,
+          "end": true
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_32_5",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_32_5",
+      "tail": "ending_32_5",
+      "size": 1,
+      "title": "我会亲手将你打入深渊",
+      "lines": [
+        "灾厄之主：我会亲手将你打入深渊"
+      ],
+      "battle": true,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.ending_33_5",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_4_0.ending_33_6",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_4_0.ending_33_7",
+          "label": null,
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_4_0.ending_33_8",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_33_5",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_33_5",
+      "tail": "ending_93_5",
+      "size": 82,
+      "title": "天地颤动，废墟在末日的轰鸣中崩塌。",
+      "lines": [
+        "天地颤动，废墟在末日的轰鸣中崩塌。",
+        "灾厄之主的黑影高耸如山，胸口的漆黑火焰燃烧着虚无与绝望。",
+        "你：胜利的法则已然确定！",
+        "暗寂之上，闪耀着金色的光芒——那是比任何时候都要耀眼的希望之光。",
+        "在光泠的法阵中，灾厄之主的力量被不断削弱。",
+        "光泠：接下来……你愿意陪我到最后一刻吗？"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.ending_94_5_1",
+          "label": "愿意",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_4_0.ending_94_5_2",
+          "label": "不愿意",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_94_5_1",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_94_5_1",
+      "tail": "ending_94_5_1",
+      "size": 1,
+      "title": "呵呵......我就知道你会这么回答。",
+      "lines": [
+        "光泠：呵呵......我就知道你会这么回答。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.ending_95_5",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_94_5_2",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_94_5_2",
+      "tail": "ending_94_5_2",
+      "size": 1,
+      "title": "呵呵......你如果真的不愿意的话，就不会站在我的面前了。",
+      "lines": [
+        "光泠：呵呵......你如果真的不愿意的话，就不会站在我的面前了。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.ending_95_5",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_95_5",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_95_5",
+      "tail": "to_title",
+      "size": 7,
+      "title": "这是你所选择的结局，你和我定下的契约。",
+      "lines": [
+        "光泠：这是你所选择的结局，你和我定下的契约。",
+        "她站了起来，牵起了自己的手。",
+        "光泠：我们会在这个你所期望的世界里，一直旅行下去。",
+        "绝望与虚无被彻底驱散，新的生活即将展开。",
+        "新的契约已然签订，少女将与你一起继续在新世界的旅途。"
+      ],
+      "battle": false,
+      "video": true,
+      "outs": [
+        {
+          "to": null,
+          "label": null,
+          "end": true
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_33_6",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_33_6",
+      "tail": "ending_110_6",
+      "size": 85,
+      "title": "灾厄之主的怒啸消散在风暴与裂痕中，天地间只剩下一片死寂。",
+      "lines": [
+        "灾厄之主的怒啸消散在风暴与裂痕中，天地间只剩下一片死寂。",
+        "废墟中央，大地轰然塌陷，露出一条向深处延伸的阶梯。",
+        "光泠：走吧，我们离目的地又近一步了。",
+        "走入幽暗的裂口，沿着阶梯向下，深入伸手不见五指的黑暗地底。",
+        "随着脚步深入，墙壁上浮现出古老的浮雕，刻画着无数生灭轮回的场景——",
+        "没由来的，一个名字突然窜到自己的脑海中。"
+      ],
+      "memory": {
+        "label": "灾厄消散",
+        "summary": "灾厄之主的怒啸散去，这一战结束了。"
+      },
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.ending_111_6",
+          "label": "“光泠”吧。",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_111_6",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_111_6",
+      "tail": "ending_111_6",
+      "size": 1,
+      "title": "孤独的主人公，需要新的同伴——那么，请为他的故事再添一笔吧。",
+      "lines": [
+        "孤独的主人公，需要新的同伴——那么，请为他的故事再添一笔吧。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": null,
+          "label": null,
+          "end": true
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_33_7",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_33_7",
+      "tail": "ending_46_7",
+      "size": 18,
+      "title": "漆黑的火焰燃烧在废墟之上，天地的裂痕不断扩大，宛如整个世界都在坠落。",
+      "lines": [
+        "漆黑的火焰燃烧在废墟之上，天地的裂痕不断扩大，宛如整个世界都在坠落。",
+        "灾厄之主伫立在破碎的天穹之下，身躯比群山更庞大，面孔在骷髅与虚无之间变幻。",
+        "你：真的，到此为止了吗......",
+        "奄奄一息地倒在废墟之上，眼前是不断崩毁的天地，还有那可怕的敌人。",
+        "你：啊......还没有......到达胜利的彼岸......",
+        "YOU ARE DEAD!"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_0.node0",
+          "label": null,
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_33_8",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_33_8",
+      "tail": "ending_48_8",
+      "size": 16,
+      "title": "漆黑的火焰燃烧在废墟之上，天地的裂痕不断扩大，宛如整个世界都在坠落。",
+      "lines": [
+        "漆黑的火焰燃烧在废墟之上，天地的裂痕不断扩大，宛如整个世界都在坠落。",
+        "灾厄之主伫立在破碎的天穹之下，身躯比群山更庞大，面孔在骷髅与虚无之间变幻。",
+        "战斗的终局，是绝望的深渊。",
+        "身躯摇摇欲坠，暗寂在战斗中被损坏，碎片纹路中的金色微光也已暗淡。",
+        "而灾厄之主却依旧屹立，祂的黑影笼罩了整个世界。",
+        "我：我要斩断苦难的枷锁。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": "chapter_0_scene_4_0.ending_49_8",
+          "label": "我要终结世界的厄难！",
+          "end": false
+        },
+        {
+          "to": "chapter_0_scene_4_0.ending_49_9",
+          "label": "我要与身边之人永不分离！",
+          "end": false
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_49_8",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_49_8",
+      "tail": "ending_165_8",
+      "size": 138,
+      "title": "天地间回荡着灾厄之主的嚎叫，似是在讥笑我们的意志孱弱不堪。",
+      "lines": [
+        "天地间回荡着灾厄之主的嚎叫，似是在讥笑我们的意志孱弱不堪。",
+        "灾厄之主缓缓露出胸口的黑焰，刹那间漫天的黑雾化作锁链，将我们牢牢束缚。",
+        "你：就算如此......",
+        "拼尽全力，提起手中的暗寂，化为一面残破的黑色盾牌，蹒跚着走向灾厄之主。",
+        "你：也要战斗到最后一刻......",
+        "孤独的行者漫步在新生的世界中，追寻着少女曾经存在过的证明。"
+      ],
+      "battle": false,
+      "video": true,
+      "outs": [
+        {
+          "to": null,
+          "label": null,
+          "end": true
+        }
+      ]
+    },
+    {
+      "id": "chapter_0_scene_4_0.ending_49_9",
+      "scene": "chapter_0_scene_4_0",
+      "head": "ending_49_9",
+      "tail": "ending_207_9",
+      "size": 167,
+      "title": "天地间回荡着灾厄之主的嚎叫，似是在讥笑我们的意志孱弱不堪。",
+      "lines": [
+        "天地间回荡着灾厄之主的嚎叫，似是在讥笑我们的意志孱弱不堪。",
+        "灾厄之主缓缓露出胸口的黑焰，刹那间漫天的黑雾化作锁链，将我们牢牢束缚。",
+        "就算如此......",
+        "拼尽全力，提起手中的暗寂，化为一面残破的黑色盾牌，蹒跚着走向灾厄之主。",
+        "也要战斗到最后一刻......",
+        "在甜蜜的幻梦中，少女与你的故事将继续书写下去，相依的二人将永不再分离。"
+      ],
+      "battle": false,
+      "video": false,
+      "outs": [
+        {
+          "to": null,
+          "label": null,
+          "end": true
+        }
+      ]
+    }
+  ]
+}

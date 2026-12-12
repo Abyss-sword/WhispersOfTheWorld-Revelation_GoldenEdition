@@ -1,0 +1,25 @@
+# Dependencies
+node_modules
+pnpm-lock.yaml
+
+# Build outputs
+dist
+dist-e2e
+dist-action3d
+build
+.bundle
+
+# Test outputs
+tests/e2e/.results
+playwright-report
+coverage
+
+# Environment files
+.env*
+
+# Logs
+*.log
+
+# IDE and editor files
+.vscode
+.idea
